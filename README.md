@@ -6,8 +6,12 @@ Dibuat untuk Tugas Besar Praktikum Struktur Data — S1 Teknologi Informasi, Tel
 ## 👤 Identitas
 
 | Nama | NIM | Kelas |
-|------|-----|-------|
-| _(isi nama)_ | _(isi NIM)_ | _(25-01 / 25-02)_ |
+|Hammad Nabil Khairy|103062530056|25-02|
+|Regi Alka Fauzan|103062530012|25-02|
+|Fakhri Ahmad Danisywar|103062500095|25-02|
+|Haudito Daniel Pardamean Lubis|103062530002|25-02|
+|Fatih Ard Allesser|103062500203|25-02|
+|Alden Ghaalib|103062500023|25-02|  
 
 ## 🧱 Struktur Data yang Digunakan
 
